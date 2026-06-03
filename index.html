@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CYBORG — The Next Chapter of Human Evolution. Experience the fusion of human intelligence and cybernetic enhancement. Launching 2077.">
+    <meta name="keywords" content="cyborg, cybernetic, enhancement, future, technology, 2077, neural, augmentation">
+    <meta name="theme-color" content="#050816">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="CYBORG — Human Was The Beginning">
+    <meta property="og:description" content="Experience the fusion of human intelligence and cybernetic enhancement.">
+    <meta property="og:type" content="website">
+    <title>CYBORG — The Next Chapter of Human Evolution</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         SECTION 1: STICKY FUTURISTIC NAVBAR
+    ============================================= -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#" class="nav-logo" aria-label="CYBORG Home">
+                <span class="logo-icon">⬡</span>
+                <span class="logo-text">CYBORG</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#hero" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#enhancements" class="nav-link" role="menuitem">Enhancements</a></li>
+                <li role="none"><a href="#comparison" class="nav-link" role="menuitem">Compare</a></li>
+                <li role="none"><a href="#timeline" class="nav-link" role="menuitem">Timeline</a></li>
+                <li role="none"><a href="#statistics" class="nav-link" role="menuitem">Stats</a></li>
+                <li role="none"><a href="#scanner" class="nav-link" role="menuitem">Scanner</a></li>
+            </ul>
+
+            <!-- CTA Button -->
+            <a href="#cta" class="nav-cta btn-primary" id="navCta">
+                <span class="btn-text">Get Augmented</span>
+                <span class="btn-glow" aria-hidden="true"></span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="toggle-bar" aria-hidden="true"></span>
+                <span class="toggle-bar" aria-hidden="true"></span>
+                <span class="toggle-bar" aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <!-- ============================================
+         SECTION 2: HERO SECTION
+    ============================================= -->
+    <section class="hero" id="hero" aria-label="Hero section">
+        <!-- Animated Background Canvas -->
+        <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+        <div class="hero-container">
+            <!-- Left Content -->
+            <div class="hero-content reveal">
+                <div class="hero-badge">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <span class="badge-text">SYSTEM ONLINE — v2.077</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">HUMAN WAS</span>
+                    <span class="title-line title-highlight">THE BEGINNING.</span>
+                    <span class="title-line">CYBORG IS</span>
+                    <span class="title-line title-accent">THE NEXT CHAPTER.</span>
+                </h1>
+
+                <p class="hero-subtitle" id="heroSubtitle" aria-label="Transcend biological limitations. Merge with technology. Become more than human. The future of evolution is not natural — it's engineered.">
+                    <!-- Typed out by JS -->
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#scanner" class="btn-primary btn-large" id="heroPrimary">
+                        <span class="btn-icon" aria-hidden="true">◈</span>
+                        <span class="btn-text">Begin Augmentation</span>
+                        <span class="btn-glow" aria-hidden="true"></span>
+                    </a>
+                    <a href="#enhancements" class="btn-secondary btn-large" id="heroSecondary">
+                        <span class="btn-text">Explore Enhancements</span>
+                        <span class="btn-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Hero Stats -->
+                <div class="hero-stats" aria-label="Quick statistics">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">2.4M+</span>
+                        <span class="hero-stat-label">Augmented</span>
+                    </div>
+                    <div class="hero-stat-divider" aria-hidden="true"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">99.7%</span>
+                        <span class="hero-stat-label">Success Rate</span>
+                    </div>
+                    <div class="hero-stat-divider" aria-hidden="true"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">∞</span>
+                        <span class="hero-stat-label">Potential</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Cyborg Visual -->
+            <div class="hero-image reveal">
+                <div class="hero-image-frame" aria-hidden="true">
+                    <div class="frame-corner frame-tl"></div>
+                    <div class="frame-corner frame-tr"></div>
+                    <div class="frame-corner frame-bl"></div>
+                    <div class="frame-corner frame-br"></div>
+                </div>
+                <img src="img/cyborg-hero.png" alt="Futuristic cyborg face with glowing neon circuitry — half human, half machine" class="hero-img" width="600" height="600" loading="eager">
+                <div class="hero-image-glow" aria-hidden="true"></div>
+                <!-- Floating HUD Elements -->
+                <div class="hud-element hud-1" aria-hidden="true">
+                    <span class="hud-label">NEURAL LINK</span>
+                    <span class="hud-value">ACTIVE</span>
+                </div>
+                <div class="hud-element hud-2" aria-hidden="true">
+                    <span class="hud-label">SYNC RATE</span>
+                    <span class="hud-value">98.6%</span>
+                </div>
+                <div class="hud-element hud-3" aria-hidden="true">
+                    <span class="hud-label">CORE TEMP</span>
+                    <span class="hud-value">36.2°C</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">SCROLL TO EXPLORE</span>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 3: CYBERNETIC ENHANCEMENTS
+    ============================================= -->
+    <section class="enhancements" id="enhancements" aria-label="Cybernetic Enhancements">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">// AUGMENTATION MODULES</span>
+                <h2 class="section-title">Cybernetic <span class="text-gradient">Enhancements</span></h2>
+                <p class="section-subtitle">Unlock superhuman capabilities through our cutting-edge cybernetic augmentation modules. Each enhancement is precision-engineered for seamless biological integration.</p>
+            </div>
+
+            <div class="enhancements-grid">
+                <!-- Card 1: Neural Interface -->
+                <div class="enhancement-card reveal reveal-delay-1" id="card-neural">
+                    <div class="card-glow" aria-hidden="true"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="48" height="48">
+                                <circle cx="32" cy="20" r="10" stroke="#00F5FF" stroke-width="2"/>
+                                <path d="M32 30v8M24 38h16M20 38v10M44 38v10M28 38v6M36 38v6" stroke="#00F5FF" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="32" cy="20" r="4" fill="#00F5FF" opacity="0.3"/>
+                                <path d="M18 20c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="4 4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Neural Interface</h3>
+                    <p class="card-description">Direct brain-computer connectivity enabling thought-speed data processing. Access the entirety of human knowledge in milliseconds.</p>
+                    <div class="card-meta">
+                        <span class="card-stat">LATENCY: 0.3ms</span>
+                        <span class="card-link">Learn more →</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Optic Enhancement -->
+                <div class="enhancement-card reveal reveal-delay-2" id="card-optic">
+                    <div class="card-glow" aria-hidden="true"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="48" height="48">
+                                <ellipse cx="32" cy="32" rx="20" ry="14" stroke="#00F5FF" stroke-width="2"/>
+                                <circle cx="32" cy="32" r="8" stroke="#00F5FF" stroke-width="2"/>
+                                <circle cx="32" cy="32" r="3" fill="#00F5FF"/>
+                                <path d="M32 18v-6M32 46v6M12 32H6M52 32h6" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M20 22l-3-3M44 22l3-3M20 42l-3 3M44 42l3 3" stroke="#8B5CF6" stroke-width="1" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Optic Enhancement</h3>
+                    <p class="card-description">Augmented reality vision with 200x zoom, infrared, ultraviolet, and electromagnetic spectrum visualization capabilities.</p>
+                    <div class="card-meta">
+                        <span class="card-stat">RESOLUTION: 32K</span>
+                        <span class="card-link">Learn more →</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Exo-Skeleton -->
+                <div class="enhancement-card reveal reveal-delay-3" id="card-exo">
+                    <div class="card-glow" aria-hidden="true"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="48" height="48">
+                                <path d="M24 16h16v8l4 4v12l-4 4v8H24v-8l-4-4V28l4-4z" stroke="#00F5FF" stroke-width="2"/>
+                                <path d="M28 24h8M28 32h8M28 40h8" stroke="#00F5FF" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M20 20l-6-2M44 20l6-2M20 44l-6 2M44 44l6 2" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+                                <rect x="30" y="28" width="4" height="8" fill="#00F5FF" opacity="0.3" rx="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Exo-Skeleton</h3>
+                    <p class="card-description">Carbon-titanium skeletal reinforcement granting 50x human strength. Withstand extreme environments and gravitational forces.</p>
+                    <div class="card-meta">
+                        <span class="card-stat">STRENGTH: 50x</span>
+                        <span class="card-link">Learn more →</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: Nano-Regeneration -->
+                <div class="enhancement-card reveal reveal-delay-4" id="card-nano">
+                    <div class="card-glow" aria-hidden="true"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="48" height="48">
+                                <path d="M32 8l6 12 12 2-8 10 2 12-12-6-12 6 2-12-8-10 12-2z" stroke="#00F5FF" stroke-width="2" stroke-linejoin="round"/>
+                                <circle cx="32" cy="32" r="6" stroke="#8B5CF6" stroke-width="1.5"/>
+                                <circle cx="32" cy="32" r="2" fill="#00F5FF"/>
+                                <path d="M32 26v-4M32 38v4M26 32h-4M38 32h4" stroke="#00F5FF" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Nano-Regeneration</h3>
+                    <p class="card-description">Programmable nanobots circulating through your bloodstream, repairing tissue damage in real-time. Achieve near-immortality.</p>
+                    <div class="card-meta">
+                        <span class="card-stat">HEAL RATE: 200x</span>
+                        <span class="card-link">Learn more →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 4: HUMAN VS CYBORG COMPARISON
+    ============================================= -->
+    <section class="comparison" id="comparison" aria-label="Human vs Cyborg Comparison">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">// COMPARATIVE ANALYSIS</span>
+                <h2 class="section-title">Human <span class="text-gradient">vs</span> Cyborg</h2>
+                <p class="section-subtitle">See how cybernetic augmentation transcends the limitations of biological evolution.</p>
+            </div>
+
+            <div class="comparison-grid">
+                <!-- Human Card -->
+                <div class="comparison-card human reveal reveal-delay-1" id="card-human">
+                    <div class="comparison-header">
+                        <div class="comparison-icon">👤</div>
+                        <h3 class="comparison-label">HUMAN</h3>
+                        <span class="comparison-version">v1.0 — BIOLOGICAL</span>
+                    </div>
+                    <ul class="comparison-list">
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Processing Speed: ~120 m/s nerve signals</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Memory: ~2.5 petabytes (degrading)</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Lifespan: ~80 years average</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Strength: Limited by muscle fiber</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Vision: 576 megapixels, visible spectrum only</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Healing: Days to months</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Connectivity: Verbal communication</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon" aria-hidden="true">○</span>
+                            <span class="item-text">Adaptability: Evolutionary timescale</span>
+                        </li>
+                    </ul>
+                    <div class="comparison-footer">
+                        <span class="comparison-rating">CAPABILITY INDEX</span>
+                        <div class="comparison-bar">
+                            <div class="bar-fill human-fill" style="--target-width: 35%;" aria-label="35% capability index"></div>
+                        </div>
+                        <span class="comparison-score">35 / 100</span>
+                    </div>
+                </div>
+
+                <!-- Cyborg Card -->
+                <div class="comparison-card cyborg reveal reveal-delay-2" id="card-cyborg">
+                    <div class="comparison-header">
+                        <div class="comparison-icon">🤖</div>
+                        <h3 class="comparison-label">CYBORG</h3>
+                        <span class="comparison-version">v7.7 — AUGMENTED</span>
+                    </div>
+                    <ul class="comparison-list">
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Processing Speed: ~300,000 km/s fiber optics</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Memory: Unlimited cloud-neural storage</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Lifespan: 500+ years (with maintenance)</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Strength: 50x amplified via exo-frame</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Vision: 32K, full EM spectrum + AR overlay</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Healing: Seconds via nano-regeneration</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Connectivity: Telepathic neural mesh</span>
+                        </li>
+                        <li class="comparison-item">
+                            <span class="item-icon upgraded" aria-hidden="true">◆</span>
+                            <span class="item-text">Adaptability: Instant modular upgrades</span>
+                        </li>
+                    </ul>
+                    <div class="comparison-footer">
+                        <span class="comparison-rating">CAPABILITY INDEX</span>
+                        <div class="comparison-bar">
+                            <div class="bar-fill cyborg-fill" style="--target-width: 97%;" aria-label="97% capability index"></div>
+                        </div>
+                        <span class="comparison-score">97 / 100</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VS Badge -->
+            <div class="vs-badge" aria-hidden="true">
+                <span class="vs-text">VS</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 5: EVOLUTION TIMELINE
+    ============================================= -->
+    <section class="timeline" id="timeline" aria-label="Evolution Timeline">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">// CHRONOLOGICAL EVOLUTION</span>
+                <h2 class="section-title">The <span class="text-gradient">Evolution</span> Timeline</h2>
+                <p class="section-subtitle">Tracing humanity's transformation from biological to cybernetic — key milestones on the path to transcendence.</p>
+            </div>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-line" aria-hidden="true"></div>
+
+                <!-- 2025 -->
+                <div class="timeline-item left reveal" id="tl-2025">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2025</span>
+                        <h3 class="timeline-title">First Neural Chip</h3>
+                        <p class="timeline-description">The first successful human brain-computer interface implant enables direct neural communication with digital systems.</p>
+                    </div>
+                </div>
+
+                <!-- 2032 -->
+                <div class="timeline-item right reveal" id="tl-2032">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2032</span>
+                        <h3 class="timeline-title">Synthetic Organs</h3>
+                        <p class="timeline-description">Lab-grown cybernetic organs surpass biological counterparts in efficiency, eliminating transplant waitlists worldwide.</p>
+                    </div>
+                </div>
+
+                <!-- 2041 -->
+                <div class="timeline-item left reveal" id="tl-2041">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2041</span>
+                        <h3 class="timeline-title">Nano-Blood Deployed</h3>
+                        <p class="timeline-description">Programmable nanobots enter mainstream medicine, enabling real-time cellular repair and disease eradication from within.</p>
+                    </div>
+                </div>
+
+                <!-- 2055 -->
+                <div class="timeline-item right reveal" id="tl-2055">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2055</span>
+                        <h3 class="timeline-title">Full Exo-Integration</h3>
+                        <p class="timeline-description">The first fully integrated exo-skeleton merges seamlessly with human anatomy, granting 50x strength enhancement.</p>
+                    </div>
+                </div>
+
+                <!-- 2067 -->
+                <div class="timeline-item left reveal" id="tl-2067">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2067</span>
+                        <h3 class="timeline-title">Consciousness Upload</h3>
+                        <p class="timeline-description">Breakthrough in consciousness mapping allows partial memory backup and neural state preservation in quantum cloud networks.</p>
+                    </div>
+                </div>
+
+                <!-- 2077 -->
+                <div class="timeline-item right reveal" id="tl-2077">
+                    <div class="timeline-dot final-dot" aria-hidden="true"></div>
+                    <div class="timeline-content timeline-final">
+                        <span class="timeline-year">2077</span>
+                        <h3 class="timeline-title">CYBORG Era Begins</h3>
+                        <p class="timeline-description">Full human-machine symbiosis achieved. The CYBORG program launches publicly, offering complete augmentation packages to all of humanity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 6: STATISTICS DASHBOARD
+    ============================================= -->
+    <section class="statistics" id="statistics" aria-label="Statistics Dashboard">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">// GLOBAL METRICS</span>
+                <h2 class="section-title">Augmentation <span class="text-gradient">Statistics</span></h2>
+                <p class="section-subtitle">Real-time metrics from the CYBORG global network — the numbers behind the next evolution.</p>
+            </div>
+
+            <div class="stats-grid">
+                <!-- Stat 1 -->
+                <div class="stat-card reveal reveal-delay-1" id="stat-augmented">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" width="32" height="32" fill="none"><circle cx="20" cy="14" r="8" stroke="#00F5FF" stroke-width="2"/><path d="M8 36c0-6.6 5.4-12 12-12s12 5.4 12 12" stroke="#00F5FF" stroke-width="2"/></svg>
+                    </div>
+                    <span class="stat-number" data-target="2400000" data-suffix="+">0</span>
+                    <span class="stat-label">Augmented Humans</span>
+                    <div class="stat-bar" aria-hidden="true">
+                        <div class="stat-bar-fill" style="--bar-width: 87%;"></div>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="stat-card reveal reveal-delay-2" id="stat-procedures">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" width="32" height="32" fill="none"><rect x="8" y="8" width="24" height="24" rx="4" stroke="#8B5CF6" stroke-width="2"/><path d="M16 20h8M20 16v8" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <span class="stat-number" data-target="12750" data-suffix="+">0</span>
+                    <span class="stat-label">Daily Procedures</span>
+                    <div class="stat-bar" aria-hidden="true">
+                        <div class="stat-bar-fill" style="--bar-width: 72%;"></div>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="stat-card reveal reveal-delay-3" id="stat-success">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" width="32" height="32" fill="none"><circle cx="20" cy="20" r="14" stroke="#00F5FF" stroke-width="2"/><path d="M14 20l4 4 8-8" stroke="#00F5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <span class="stat-number" data-target="99" data-suffix=".7%">0</span>
+                    <span class="stat-label">Success Rate</span>
+                    <div class="stat-bar" aria-hidden="true">
+                        <div class="stat-bar-fill" style="--bar-width: 99%;"></div>
+                    </div>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="stat-card reveal reveal-delay-4" id="stat-clinics">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" width="32" height="32" fill="none"><path d="M20 6l14 10v18H6V16z" stroke="#8B5CF6" stroke-width="2" stroke-linejoin="round"/><rect x="16" y="24" width="8" height="10" stroke="#8B5CF6" stroke-width="2"/></svg>
+                    </div>
+                    <span class="stat-number" data-target="847" data-suffix="+">0</span>
+                    <span class="stat-label">Global Clinics</span>
+                    <div class="stat-bar" aria-hidden="true">
+                        <div class="stat-bar-fill" style="--bar-width: 64%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 7: NEURAL SCANNER
+    ============================================= -->
+    <section class="scanner" id="scanner" aria-label="Neural Scanner">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">// COMPATIBILITY ANALYSIS</span>
+                <h2 class="section-title">Neural <span class="text-gradient">Scanner</span></h2>
+                <p class="section-subtitle">Initiate a cybernetic compatibility scan to assess your augmentation potential.</p>
+            </div>
+
+            <div class="scanner-container reveal">
+                <!-- Scanner Display -->
+                <div class="scanner-display" id="scannerDisplay">
+                    <!-- Corner Brackets -->
+                    <div class="scanner-corner sc-tl" aria-hidden="true"></div>
+                    <div class="scanner-corner sc-tr" aria-hidden="true"></div>
+                    <div class="scanner-corner sc-bl" aria-hidden="true"></div>
+                    <div class="scanner-corner sc-br" aria-hidden="true"></div>
+
+                    <!-- Scan Line -->
+                    <div class="scan-line" id="scanLine" aria-hidden="true"></div>
+
+                    <!-- Scanner Content -->
+                    <div class="scanner-content">
+                        <div class="scanner-crosshair" aria-hidden="true">
+                            <div class="crosshair-h"></div>
+                            <div class="crosshair-v"></div>
+                            <div class="crosshair-circle"></div>
+                        </div>
+
+                        <div class="scanner-status" id="scannerStatus">
+                            <span class="status-icon" aria-hidden="true">⬡</span>
+                            <span class="status-text">AWAITING SCAN INITIATION</span>
+                        </div>
+
+                        <div class="scanner-progress-container">
+                            <div class="scanner-progress" id="scannerProgress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <span class="progress-percent" id="progressPercent">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Scanner Side Data -->
+                    <div class="scanner-side-data left-data" aria-hidden="true">
+                        <div class="data-row"><span>SYS://</span><span class="data-val">ONLINE</span></div>
+                        <div class="data-row"><span>MEM://</span><span class="data-val">4.2TB</span></div>
+                        <div class="data-row"><span>CPU://</span><span class="data-val">98.2%</span></div>
+                    </div>
+                    <div class="scanner-side-data right-data" aria-hidden="true">
+                        <div class="data-row"><span>NET://</span><span class="data-val">SECURE</span></div>
+                        <div class="data-row"><span>LAT://</span><span class="data-val">0.3ms</span></div>
+                        <div class="data-row"><span>VER://</span><span class="data-val">7.7.0</span></div>
+                    </div>
+                </div>
+
+                <!-- Scanner Results -->
+                <div class="scanner-results" id="scannerResults">
+                    <div class="scanner-result" data-module="Neural Interface">
+                        <span class="result-module">Neural Interface</span>
+                        <div class="result-bar"><div class="result-fill"></div></div>
+                        <span class="result-score">—</span>
+                    </div>
+                    <div class="scanner-result" data-module="Optic Enhancement">
+                        <span class="result-module">Optic Enhancement</span>
+                        <div class="result-bar"><div class="result-fill"></div></div>
+                        <span class="result-score">—</span>
+                    </div>
+                    <div class="scanner-result" data-module="Exo-Skeleton">
+                        <span class="result-module">Exo-Skeleton</span>
+                        <div class="result-bar"><div class="result-fill"></div></div>
+                        <span class="result-score">—</span>
+                    </div>
+                    <div class="scanner-result" data-module="Nano-Regeneration">
+                        <span class="result-module">Nano-Regeneration</span>
+                        <div class="result-bar"><div class="result-fill"></div></div>
+                        <span class="result-score">—</span>
+                    </div>
+                </div>
+
+                <!-- Scan Button -->
+                <button class="scan-btn" id="scanBtn" type="button">
+                    <span class="scan-btn-icon" aria-hidden="true">◈</span>
+                    <span class="scan-btn-text">INITIATE SCAN</span>
+                    <span class="scan-btn-glow" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 8: CALL TO ACTION
+    ============================================= -->
+    <section class="cta-section" id="cta" aria-label="Call to action">
+        <div class="cta-bg-effects" aria-hidden="true">
+            <div class="cta-orb cta-orb-1"></div>
+            <div class="cta-orb cta-orb-2"></div>
+            <div class="cta-grid"></div>
+        </div>
+
+        <div class="section-container cta-content reveal">
+            <span class="section-tag">// YOUR EVOLUTION AWAITS</span>
+            <h2 class="cta-title">
+                THE FUTURE DOESN'T WAIT.<br>
+                <span class="text-gradient">NEITHER SHOULD YOU.</span>
+            </h2>
+            <p class="cta-subtitle">Join 2.4 million augmented humans. Transcend your biological limitations. The CYBORG program is open — your next chapter begins now.</p>
+            <button class="cta-button" id="ctaButton" type="button">
+                <span class="cta-btn-text">BEGIN YOUR TRANSFORMATION</span>
+                <span class="cta-btn-glow" aria-hidden="true"></span>
+                <span class="cta-btn-ripple" aria-hidden="true"></span>
+            </button>
+            <p class="cta-note">Free compatibility assessment • No biological commitment required</p>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 9: FOOTER
+    ============================================= -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <!-- Footer Logo -->
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo" aria-label="CYBORG Home">
+                        <span class="logo-icon">⬡</span>
+                        <span class="logo-text">CYBORG</span>
+                    </a>
+                    <p class="footer-tagline">Redefining the boundaries of human potential through cybernetic evolution.</p>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links-group">
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Program</h4>
+                        <ul class="footer-links">
+                            <li><a href="#enhancements">Enhancements</a></li>
+                            <li><a href="#comparison">Compare</a></li>
+                            <li><a href="#timeline">Timeline</a></li>
+                            <li><a href="#statistics">Statistics</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Resources</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Research Papers</a></li>
+                            <li><a href="#">Safety Protocols</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Connect</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Neural Network</a></li>
+                            <li><a href="#">CyberComm</a></li>
+                            <li><a href="#">HoloMail</a></li>
+                            <li><a href="#">TeleGrid</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2077 CYBORG Corporation. All rights reserved.</span>
+                <div class="footer-legal">
+                    <a href="#">Privacy Protocol</a>
+                    <a href="#">Terms of Augmentation</a>
+                    <a href="#">Neural Compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
